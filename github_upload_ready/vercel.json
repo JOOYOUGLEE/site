@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/index.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{__pycache__/**,**/__pycache__/**,*.pyc,**/*.pyc,*.xlsx,geocode_cache.json,build_actual_youth_housing_supply.py,geocode_actual_youth_housing_supply.py,summary.md,geocode_summary.md,server.*.log,service_overview.md}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/api/index"
+    }
+  ]
+}
